@@ -138,7 +138,7 @@ BREAKING CHANGES:
   `staticdeploy/admin-console`
 - the `staticdeploy/staticdeploy` image requires a slightly different
   configuration than the previous three images. Refer to
-  [the documentation](https://staticdeploy.io/_/v0.12.0/docs/guides-deploying-staticdeploy-with-docker)
+  [the documentation](./website/docs/guides-deploying-staticdeploy-with-docker.md)
   for details
 - SQLite is not supported anymore as a databse
 - due to the SQL migrations library having changed, a _migration of the saved
@@ -189,7 +189,7 @@ Features:
 - allow passing options to the **cli** via config file
 - allow specifying a custom status code for the fallback asset
 - allow specifying custom headers for bundle assets
-- make [staticdeploy.io](https://staticdeploy.io) GDPR compliant
+- make staticdeploy.io GDPR compliant
 
 ## 0.8.0 (June 19, 2018)
 

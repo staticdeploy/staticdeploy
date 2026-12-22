@@ -1,7 +1,7 @@
 module.exports = {
     title: "StaticDeploy",
     tagline: "An Open-Source Platform for Deploying Static Apps",
-    url: "https://staticdeploy.io",
+    url: "http://localhost:3000",
     // When building for production, use relative urls, which will be correctly
     // handled by StaticDeploy. Use the BUILD_FOR_PRODUCTION instead of the
     // NODE_ENV === "production" check because when building the website with
@@ -18,10 +18,6 @@ module.exports = {
         {
             label: "GitHub",
             href: "https://github.com/staticdeploy/staticdeploy"
-        },
-        {
-            label: "Privacy",
-            href: "./privacyPolicy"
         }
     ],
     headerIcon: "images/logo.svg",

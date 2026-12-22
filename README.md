@@ -1,5 +1,9 @@
-[![CircleCI](https://img.shields.io/circleci/project/github/staticdeploy/staticdeploy.svg)](https://circleci.com/gh/staticdeploy/staticdeploy)
-[![codecov](https://codecov.io/gh/staticdeploy/staticdeploy/branch/master/graph/badge.svg)](https://codecov.io/gh/staticdeploy/staticdeploy)
+> **⚠️ This project is unmaintained.** The last released version is v0.15.5.
+>
+> The `staticdeploy.io` domain is no longer ours: do not use it or any of its
+> subdomains. In particular, older versions of the quickstart pointed the CLI
+> (and its auth token) to `local.staticdeploy.io`. If you followed them, change
+> your `STATICDEPLOY_API_URL`.
 
 <br />
 
@@ -20,8 +24,8 @@ StaticDeploy was created with two objectives in mind:
   version for each branch / pull request, so that frontend developers can show
   their work-in-progress and get early feedback from their clients
 
-For more information on StaticDeploy visit
-[staticdeploy.io](https://staticdeploy.io).
+For more information on StaticDeploy see the
+[documentation](./website/docs/getting-started-overview.md).
 
 ## Projects
 
@@ -48,8 +52,7 @@ This is the StaticDeploy monorepo, which includes several different projects:
 - [sdk](./sdk): browser and nodejs SDK for StaticDeploy's API
 - [cli](./cli): CLI tool to deploy static apps
 - [management-console](./management-console): web GUI for the API
-- [website](./website): landing page and documentation, deployed with
-  StaticDeploy on [staticdeploy.io](https://staticdeploy.io)
+- [website](./website): landing page and [documentation](./website/docs)
 
 ## Contributing
 

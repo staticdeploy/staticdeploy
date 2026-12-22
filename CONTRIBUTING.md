@@ -73,5 +73,5 @@ Then, push everything to the default remote:
 git push --tags origin master
 ```
 
-The CI server (CircleCI) will pick up from here, running tests on the tag,
-compiling the code and publishing public modules to npm.
+The project is unmaintained and its CI configuration has been removed, so
+nothing gets tested or published automatically.

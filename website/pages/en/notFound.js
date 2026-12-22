@@ -28,7 +28,7 @@ module.exports = () => (
                     <div className="section promoSection">
                         <div className="promoRow">
                             <div className="pluginRowBlock">
-                                <Button href="https://staticdeploy.io">
+                                <Button href="/">
                                     {"Back to the homepage"}
                                 </Button>
                             </div>

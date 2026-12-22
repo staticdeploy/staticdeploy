@@ -8,21 +8,27 @@ For this quickstart you'll need:
 - a recent version of [docker](https://docs.docker.com/install/)
 - a recent version of [nodejs](https://nodejs.org/en/)
 
+> `*.localhost` hostnames always refer to your own machine. If your system can't
+> resolve them, add this line to your `/etc/hosts` file:
+>
+> ```
+> 127.0.0.1 staticdeploy.localhost demo-static-app.localhost
+> ```
+
 ## Set up StaticDeploy with docker
 
 - start StaticDeploy:
 
   ```sh
   docker run --rm --init \
-    -e MANAGEMENT_HOSTNAME=local.staticdeploy.io \
+    -e MANAGEMENT_HOSTNAME=staticdeploy.localhost \
     -e ENFORCE_AUTH=false \
     -p 80:80 \
     staticdeploy/staticdeploy
   ```
 
 - visit the Management Console at
-  [local.staticdeploy.io](http://local.staticdeploy.io/) (which points to
-  `127.0.0.1`)
+  [staticdeploy.localhost](http://staticdeploy.localhost/)
 
 ## Publish a static app
 
@@ -35,7 +41,7 @@ For this quickstart you'll need:
 - configure the CLI using environment variables:
 
   ```sh
-  export STATICDEPLOY_API_URL=http://local.staticdeploy.io/api
+  export STATICDEPLOY_API_URL=http://staticdeploy.localhost/api
   ```
 
 - clone the StaticDeploy repository and `cd` into it:
@@ -55,21 +61,18 @@ For this quickstart you'll need:
     --description "version 1.0.0"
   ```
 
-- deploy the bundle to `demo-static-app.staticdeploy.io`:
+- deploy the bundle to `demo-static-app.localhost`:
 
   ```sh
   staticdeploy deploy \
     --app demo-static-app \
-    --entrypoint demo-static-app.staticdeploy.io/ \
+    --entrypoint demo-static-app.localhost/ \
     --bundle demo-static-app:master
   ```
 
-- visit
-  [demo-static-app.staticdeploy.io](http://demo-static-app.staticdeploy.io/)
-  (which also points to `127.0.0.1`)
+- visit [demo-static-app.localhost](http://demo-static-app.localhost/)
 
 - check out the deployment on the Management Console at
-  [local.staticdeploy.io](http://local.staticdeploy.io/). Try modifying the
+  [staticdeploy.localhost](http://staticdeploy.localhost/). Try modifying the
   entrypoint configuration and see how
-  [demo-static-app.staticdeploy.io](http://demo-static-app.staticdeploy.io/)
-  changes
+  [demo-static-app.localhost](http://demo-static-app.localhost/) changes
